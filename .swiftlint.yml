@@ -1,6 +1,8 @@
 included:
   - App
   - Tests
+  - PracticeKit/Sources
+  - PracticeKit/Tests
 line_length: 120
 identifier_name:
   min_length: 2
