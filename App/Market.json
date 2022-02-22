@@ -1,0 +1,32 @@
+[
+  {
+    "front": "la naranja",
+    "back": "the orange",
+    "example": "Quiero una naranja."
+  },
+  {
+    "front": "el pan",
+    "back": "the bread",
+    "example": "El pan está caliente."
+  },
+  {
+    "front": "la bolsa",
+    "back": "the bag",
+    "example": "¿Necesita una bolsa?"
+  },
+  {
+    "front": "el queso",
+    "back": "the cheese",
+    "example": "¿Cuánto cuesta el queso?"
+  },
+  {
+    "front": "la manzana",
+    "back": "the apple",
+    "example": "La manzana es roja."
+  },
+  {
+    "front": "el cambio",
+    "back": "the change",
+    "example": "Aquí tiene el cambio."
+  }
+]
