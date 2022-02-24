@@ -13,6 +13,7 @@
 		5694970A359DA02FEE6B8945 /* MarketTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE0D7A25E07F8F31E031C818 /* MarketTests.swift */; };
 		9105EAFEB2337A30C1A0407F /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E60D5088B6F0A537C0D90EE /* PracticeView.swift */; };
 		A289D606AEC040CA9A39F7C3 /* PocketSpanishApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6CB0A0024E12F1D89E1066 /* PocketSpanishApp.swift */; };
+		CB0CEB0EEA57B11BE93B4D97 /* MarketCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1BD719BD9D3D5EEE97AF451 /* MarketCard.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -30,6 +31,7 @@
 		73266EFB491F52306E911BFC /* Market.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Market.json; sourceTree = "<group>"; };
 		899E5A19EC99127B0AC542EC /* PracticeKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PracticeKit; path = PracticeKit; sourceTree = SOURCE_ROOT; };
 		97020F2F8379C4286DB7E375 /* PocketSpanishTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PocketSpanishTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1BD719BD9D3D5EEE97AF451 /* MarketCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketCard.swift; sourceTree = "<group>"; };
 		C22022C90E5F15F973424D33 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		CE0D7A25E07F8F31E031C818 /* MarketTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketTests.swift; sourceTree = "<group>"; };
 		CF6CB0A0024E12F1D89E1066 /* PocketSpanishApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketSpanishApp.swift; sourceTree = "<group>"; };
@@ -73,6 +75,7 @@
 			children = (
 				C22022C90E5F15F973424D33 /* Info.plist */,
 				73266EFB491F52306E911BFC /* Market.json */,
+				C1BD719BD9D3D5EEE97AF451 /* MarketCard.swift */,
 				CFE151403377CD30F68D5116 /* MarketDeck.swift */,
 				CF6CB0A0024E12F1D89E1066 /* PocketSpanishApp.swift */,
 				1E60D5088B6F0A537C0D90EE /* PracticeView.swift */,
@@ -183,6 +186,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CB0CEB0EEA57B11BE93B4D97 /* MarketCard.swift in Sources */,
 				1399C647F45DF53175837341 /* MarketDeck.swift in Sources */,
 				A289D606AEC040CA9A39F7C3 /* PocketSpanishApp.swift in Sources */,
 				9105EAFEB2337A30C1A0407F /* PracticeView.swift in Sources */,

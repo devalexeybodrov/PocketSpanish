@@ -15,10 +15,8 @@ struct PracticeView: View {
             ScrollView {
                 VStack(spacing: 24) {
                     if let card = round.current {
-                        Text(card.front).font(.largeTitle)
+                        MarketCard(card: card, revealed: round.isRevealed)
                         if round.isRevealed {
-                            Text(card.back)
-                            Text(card.example)
                             HStack {
                                 Button("Again") { round.rate(.again) }
                                 Button("Got it") { round.rate(.remembered) }
