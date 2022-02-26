@@ -47,4 +47,29 @@ final class RoundTests: XCTestCase {
         XCTAssertFalse(round.isRevealed)
         XCTAssertEqual(round.reviews, 0)
     }
+
+    func testUndoingAMissDoesNotDuplicateTheCard() {
+        var round = Round(cards: [first, second])
+        round.reveal()
+        round.rate(.again)
+        round.undo()
+        round.undo()
+        XCTAssertEqual(round.current, first)
+        XCTAssertEqual(round.reviews, 0)
+        XCTAssertEqual(round.completed, 0)
+        XCTAssertTrue(round.isRevealed)
+        XCTAssertFalse(round.canUndo)
+        round.rate(.remembered)
+        XCTAssertEqual(round.current, second)
+    }
+
+    func testUndoBringsBackTheLastCardAfterFinishing() {
+        var round = Round(cards: [first])
+        round.reveal()
+        round.rate(.remembered)
+        XCTAssertTrue(round.canUndo)
+        round.undo()
+        XCTAssertEqual(round.current, first)
+        XCTAssertEqual(round.completed, 0)
+    }
 }
