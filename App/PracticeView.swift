@@ -21,7 +21,7 @@ struct PracticeView: View {
                         controls
                     } else {
                         Text("All done!").font(.title.bold())
-                        Text("\(round.reviews) extra tries")
+                        Text(round.reviews == 1 ? "1 extra try" : "\(round.reviews) extra tries")
                         Button { round = Round(cards: cards) } label: {
                             actionLabel("Start over")
                         }
@@ -30,6 +30,11 @@ struct PracticeView: View {
                 .padding(20)
             }
             .navigationTitle("Pocket Spanish")
+            .toolbar {
+                if round.canUndo {
+                    Button("Undo") { round.undo() }
+                }
+            }
         }
         .navigationViewStyle(.stack)
     }
