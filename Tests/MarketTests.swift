@@ -12,4 +12,11 @@ final class MarketTests: XCTestCase {
     func testEmptyDeckIsReported() {
         XCTAssertThrowsError(try MarketDeck.decode(Data("[]".utf8)))
     }
+
+    func testCardWithAMissingAnswerIsRejected() {
+        let json = #"[{"front":"la bolsa","back":" ","example":"Una bolsa."}]"#
+        XCTAssertThrowsError(try MarketDeck.decode(Data(json.utf8))) { error in
+            XCTAssertEqual(error as? MarketDeck.Issue, .incompleteCards)
+        }
+    }
 }
